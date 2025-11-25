@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Masum's 7-Day Study Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="dashboard">
+    <h1>Masum’s 7-Day Study Tracker</h1>
+    <p class="subtitle">Track your weekly programming journey-study hours, coding practice, habits, and tasks from Monday to Sunday.</p>
+
+    <!-- WEEKLY SUMMARY -->
+    <section class="card">
+        <div class="section-title">Weekly Summary</div>
+        <div class="weekly-layout">
+            <div class="weekly-left">
+                <div class="donut" id="weeklyDonut" style="--value:0">
+                    <span id="weeklyPercent">0%</span>
+                </div>
+                <div class="weekly-numbers">
+                    Habits: <span id="weeklyHabitsDone">0</span>/<span id="weeklyHabitsTotal">0</span><br>
+                    Tasks: <span id="weeklyTasksDone">0</span>/<span id="weeklyTasksTotal">0</span><br>
+                    Study hours: <span id="weeklyHoursTotal">0.0</span> h
+                </div>
+            </div>
+            <div class="weekly-bars">
+                <div class="bar-chart">
+                    <div class="bar-col">
+                        <div class="bar" id="bar-mon"></div>
+                        <div class="bar-label">Mon</div>
+                        <div class="bar-hours" id="hours-label-mon">0h</div>
+                    </div>
+                    <div class="bar-col">
+                        <div class="bar" id="bar-tue"></div>
+                        <div class="bar-label">Tue</div>
+                        <div class="bar-hours" id="hours-label-tue">0h</div>
+                    </div>
+                    <div class="bar-col">
+                        <div class="bar" id="bar-wed"></div>
+                        <div class="bar-label">Wed</div>
+                        <div class="bar-hours" id="hours-label-wed">0h</div>
+                    </div>
+                    <div class="bar-col">
+                        <div class="bar" id="bar-thu"></div>
+                        <div class="bar-label">Thu</div>
+                        <div class="bar-hours" id="hours-label-thu">0h</div>
+                    </div>
+                    <div class="bar-col">
+                        <div class="bar" id="bar-fri"></div>
+                        <div class="bar-label">Fri</div>
+                        <div class="bar-hours" id="hours-label-fri">0h</div>
+                    </div>
+                    <div class="bar-col">
+                        <div class="bar" id="bar-sat"></div>
+                        <div class="bar-label">Sat</div>
+                        <div class="bar-hours" id="hours-label-sat">0h</div>
+                    </div>
+                    <div class="bar-col">
+                        <div class="bar" id="bar-sun"></div>
+                        <div class="bar-label">Sun</div>
+                        <div class="bar-hours" id="hours-label-sun">0h</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7-DAY DETAIL CARDS -->
+    <section class="week-grid">
+        <!-- MONDAY -->
+        <div class="day-card" data-day="mon">
+            <div class="day-header">
+                <div>
+                    <div class="day-name">Monday</div>
+                    <div class="day-tag">Classes + coding start</div>
+                </div>
+                <div class="day-donut" data-day="mon" style="--value:0">
+                    <span>0%</span>
+                </div>
+            </div>
+            <div class="day-stats-text">
+                <span class="day-completed" data-day="mon">0</span> /
+                <span class="day-total" data-day="mon">0</span> items done
+            </div>
+            <div class="hours-row">
+                <label>Study hours:</label>
+                <input type="number" min="0" step="0.5" class="hours-input" id="hours-mon" placeholder="e.g. 3.5">
+            </div>
+            <div class="habit-list">
+                <p class="small-title">Habits</p>
+                <label><input type="checkbox" class="habit-checkbox" data-day="mon"> Attend all classes</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="mon"> 45–60 min JavaScript practice</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="mon"> 20 min English speaking</label>
+            </div>
+            <div class="task-list">
+                <p class="small-title">Tasks</p>
+                <label><input type="checkbox" class="task-checkbox" data-day="mon"> Review Monday lecture notes</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="mon"> Work on side project</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="mon"> Push code to GitHub</label>
+            </div>
+        </div>
+
+        <!-- TUESDAY -->
+        <div class="day-card" data-day="tue">
+            <div class="day-header">
+                <div>
+                    <div class="day-name">Tuesday</div>
+                    <div class="day-tag">Follow-up & practice</div>
+                </div>
+                <div class="day-donut" data-day="tue" style="--value:0">
+                    <span>0%</span>
+                </div>
+            </div>
+            <div class="day-stats-text">
+                <span class="day-completed" data-day="tue">0</span> /
+                <span class="day-total" data-day="tue">0</span> items done
+            </div>
+            <div class="hours-row">
+                <label>Study hours:</label>
+                <input type="number" min="0" step="0.5" class="hours-input" id="hours-tue" placeholder="e.g. 3.0">
+            </div>
+            <div class="habit-list">
+                <p class="small-title">Habits</p>
+                <label><input type="checkbox" class="habit-checkbox" data-day="tue"> Attend all classes</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="tue"> JS practice (arrays / objects)</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="tue"> 15 min English reading</label>
+            </div>
+            <div class="task-list">
+                <p class="small-title">Tasks</p>
+                <label><input type="checkbox" class="task-checkbox" data-day="tue"> Complete one small JS project</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="tue"> Organize notes</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="tue"> Review yesterday’s mistakes</label>
+            </div>
+        </div>
+
+        <!-- WEDNESDAY -->
+        <div class="day-card" data-day="wed">
+            <div class="day-header">
+                <div>
+                    <div class="day-name">Wednesday</div>
+                    <div class="day-tag">Mid-week focus</div>
+                </div>
+                <div class="day-donut" data-day="wed" style="--value:0">
+                    <span>0%</span>
+                </div>
+            </div>
+            <div class="day-stats-text">
+                <span class="day-completed" data-day="wed">0</span> /
+                <span class="day-total" data-day="wed">0</span> items done
+            </div>
+            <div class="hours-row">
+                <label>Study hours:</label>
+                <input type="number" min="0" step="0.5" class="hours-input" id="hours-wed" placeholder="e.g. 4.0">
+            </div>
+            <div class="habit-list">
+                <p class="small-title">Habits</p>
+                <label><input type="checkbox" class="habit-checkbox" data-day="wed"> No phone during study blocks</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="wed"> 60 min JS coding</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="wed"> 20 min English listening</label>
+            </div>
+            <div class="task-list">
+                <p class="small-title">Tasks</p>
+                <label><input type="checkbox" class="task-checkbox" data-day="wed"> Finish assignments due this week</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="wed"> Fix bugs in side project</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="wed"> Revise one old topic</label>
+            </div>
+        </div>
+
+        <!-- THURSDAY -->
+        <div class="day-card" data-day="thu">
+            <div class="day-header">
+                <div>
+                    <div class="day-name">Thursday</div>
+                    <div class="day-tag">Deep practice</div>
+                </div>
+                <div class="day-donut" data-day="thu" style="--value:0">
+                    <span>0%</span>
+                </div>
+            </div>
+            <div class="day-stats-text">
+                <span class="day-completed" data-day="thu">0</span> /
+                <span class="day-total" data-day="thu">0</span> items done
+            </div>
+            <div class="hours-row">
+                <label>Study hours:</label>
+                <input type="number" min="0" step="0.5" class="hours-input" id="hours-thu" placeholder="e.g. 3.5">
+            </div>
+            <div class="habit-list">
+                <p class="small-title">Habits</p>
+                <label><input type="checkbox" class="habit-checkbox" data-day="thu"> 2 focused study sessions</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="thu"> JS practice (functions / DOM)</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="thu"> Speak English with someone</label>
+            </div>
+            <div class="task-list">
+                <p class="small-title">Tasks</p>
+                <label><input type="checkbox" class="task-checkbox" data-day="thu"> Work on portfolio / GitHub README</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="thu"> Review this week’s concepts</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="thu"> Note doubts to ask teacher</label>
+            </div>
+        </div>
+
+        <!-- FRIDAY -->
+        <div class="day-card" data-day="fri">
+            <div class="day-header">
+                <div>
+                    <div class="day-name">Friday</div>
+                    <div class="day-tag">Wrap-up & push</div>
+                </div>
+                <div class="day-donut" data-day="fri" style="--value:0">
+                    <span>0%</span>
+                </div>
+            </div>
+            <div class="day-stats-text">
+                <span class="day-completed" data-day="fri">0</span> /
+                <span class="day-total" data-day="fri">0</span> items done
+            </div>
+            <div class="hours-row">
+                <label>Study hours:</label>
+                <input type="number" min="0" step="0.5" class="hours-input" id="hours-fri" placeholder="e.g. 3.0">
+            </div>
+            <div class="habit-list">
+                <p class="small-title">Habits</p>
+                <label><input type="checkbox" class="habit-checkbox" data-day="fri"> Attend all classes</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="fri"> 45 min JS revision</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="fri"> Plan weekend study blocks</label>
+            </div>
+            <div class="task-list">
+                <p class="small-title">Tasks</p>
+                <label><input type="checkbox" class="task-checkbox" data-day="fri"> Finish all pending tasks</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="fri"> Clean desk & files</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="fri"> Quick weekly reflection</label>
+            </div>
+        </div>
+
+        <!-- SATURDAY -->
+        <div class="day-card" data-day="sat">
+            <div class="day-header">
+                <div>
+                    <div class="day-name">Saturday</div>
+                    <div class="day-tag">Long coding day</div>
+                </div>
+                <div class="day-donut" data-day="sat" style="--value:0">
+                    <span>0%</span>
+                </div>
+            </div>
+            <div class="day-stats-text">
+                <span class="day-completed" data-day="sat">0</span> /
+                <span class="day-total" data-day="sat">0</span> items done
+            </div>
+            <div class="hours-row">
+                <label>Study hours:</label>
+                <input type="number" min="0" step="0.5" class="hours-input" id="hours-sat" placeholder="e.g. 5.0">
+            </div>
+            <div class="habit-list">
+                <p class="small-title">Habits</p>
+                <label><input type="checkbox" class="habit-checkbox" data-day="sat"> 2+ hours coding</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="sat"> 30 min English (movie / video)</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="sat"> Small walk or exercise</label>
+            </div>
+            <div class="task-list">
+                <p class="small-title">Tasks</p>
+                <label><input type="checkbox" class="task-checkbox" data-day="sat"> Build / improve one feature</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="sat"> Practice problem solving</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="sat"> Update study tracker notes</label>
+            </div>
+        </div>
+
+        <!-- SUNDAY -->
+        <div class="day-card" data-day="sun">
+            <div class="day-header">
+                <div>
+                    <div class="day-name">Sunday</div>
+                    <div class="day-tag">Review & reset</div>
+                </div>
+                <div class="day-donut" data-day="sun" style="--value:0">
+                    <span>0%</span>
+                </div>
+            </div>
+            <div class="day-stats-text">
+                <span class="day-completed" data-day="sun">0</span> /
+                <span class="day-total" data-day="sun">0</span> items done
+            </div>
+            <div class="hours-row">
+                <label>Study hours:</label>
+                <input type="number" min="0" step="0.5" class="hours-input" id="hours-sun" placeholder="e.g. 2.5">
+            </div>
+            <div class="habit-list">
+                <p class="small-title">Habits</p>
+                <label><input type="checkbox" class="habit-checkbox" data-day="sun"> Light revision only</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="sun"> Plan next week</label>
+                <label><input type="checkbox" class="habit-checkbox" data-day="sun"> Sleep early</label>
+            </div>
+            <div class="task-list">
+                <p class="small-title">Tasks</p>
+                <label><input type="checkbox" class="task-checkbox" data-day="sun"> Check timetable & deadlines</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="sun"> Prepare bag / devices</label>
+                <label><input type="checkbox" class="task-checkbox" data-day="sun"> Write goals for next week</label>
+            </div>
+        </div>
+    </section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
